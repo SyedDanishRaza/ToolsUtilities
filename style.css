@@ -1,0 +1,120 @@
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .navbar {
+            background-color: #6f42c1;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar:hover {
+            background-color: #563d7c;
+        }
+
+        .nav-link {
+            color: #fff !important;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ffb3ff !important;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #6f42c1, #e83e8c);
+            color: #fff;
+            padding: 150px 0;
+            text-align: center;
+            animation: zoomIn 1s ease;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .cta-btn {
+            background-color: #fd7e14;
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #6f42c1;
+        }
+
+        .card {
+            transition: box-shadow 0.3s, transform 0.3s;
+            border: none;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transform: translateY(-10px);
+        }
+
+        .pricing-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            transition: all 0.3s;
+        }
+
+        .pricing-card:hover {
+            border-color: #6f42c1;
+        }
+
+        .tool-icon {
+            font-size: 3rem;
+            color: #6f42c1;
+        }
+
+        .cta-section {
+            background-color: #6f42c1;
+            color: #fff;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .footer {
+            background-color: #6f42c1;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        .form-control {
+            transition: border-color 0.3s;
+        }
+
+        .form-control:focus {
+            border-color: #6f42c1;
+        }
+
+        /* Additional Sections Styles */
+        .about-section {
+            background-color: #e9ecef;
+            padding: 60px 0;
+        }
+
+        .faq-section {
+            background-color: #fff;
+            padding: 60px 0;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+        }
